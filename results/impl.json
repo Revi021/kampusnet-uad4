@@ -1,0 +1,26 @@
+{
+ "rows": [
+  {
+   "variant": "kruskal-naif (sorted(edges), __lt__ dataclass)",
+   "median": 0.04397626200000104,
+   "sd": 0.00019905897856311206
+  },
+  {
+   "variant": "kruskal (key=(biaya,u,v))",
+   "median": 0.02362990199998194,
+   "sd": 0.0017756636675887044
+  },
+  {
+   "variant": "kruskal (key=biaya saja)",
+   "median": 0.012247811000008824,
+   "sd": 7.683391364710491e-05
+  },
+  {
+   "variant": "prim (heapq)",
+   "median": 0.03396446599998626,
+   "sd": 0.0011189943742544012
+  }
+ ],
+ "lt_calls": 324070,
+ "lt_share_pct": 44.7
+}

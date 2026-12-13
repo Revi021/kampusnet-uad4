@@ -1,0 +1,132 @@
+{
+ "rows": [
+  {
+   "kind": "uncorrelated",
+   "cap_ratio": 0.3,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 13.11,
+    "max_gap_pct": 29.28
+   },
+   "weight": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 14.18,
+    "max_gap_pct": 29.24
+   },
+   "density": {
+    "fail_pct": 65.0,
+    "mean_gap_pct": 0.39,
+    "max_gap_pct": 2.73
+   }
+  },
+  {
+   "kind": "uncorrelated",
+   "cap_ratio": 0.5,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 99.7,
+    "mean_gap_pct": 4.97,
+    "max_gap_pct": 16.59
+   },
+   "weight": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 14.01,
+    "max_gap_pct": 28.8
+   },
+   "density": {
+    "fail_pct": 62.3,
+    "mean_gap_pct": 0.26,
+    "max_gap_pct": 1.74
+   }
+  },
+  {
+   "kind": "weakly",
+   "cap_ratio": 0.3,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 9.82,
+    "max_gap_pct": 17.53
+   },
+   "weight": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 15.42,
+    "max_gap_pct": 25.99
+   },
+   "density": {
+    "fail_pct": 81.3,
+    "mean_gap_pct": 0.52,
+    "max_gap_pct": 2.27
+   }
+  },
+  {
+   "kind": "weakly",
+   "cap_ratio": 0.5,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 7.31,
+    "max_gap_pct": 11.98
+   },
+   "weight": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 11.38,
+    "max_gap_pct": 18.25
+   },
+   "density": {
+    "fail_pct": 83.0,
+    "mean_gap_pct": 0.36,
+    "max_gap_pct": 1.37
+   }
+  },
+  {
+   "kind": "strongly",
+   "cap_ratio": 0.3,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 17.24,
+    "max_gap_pct": 26.91
+   },
+   "weight": {
+    "fail_pct": 96.3,
+    "mean_gap_pct": 2.81,
+    "max_gap_pct": 5.73
+   },
+   "density": {
+    "fail_pct": 96.3,
+    "mean_gap_pct": 2.81,
+    "max_gap_pct": 5.73
+   }
+  },
+  {
+   "kind": "strongly",
+   "cap_ratio": 0.5,
+   "n": 50,
+   "trials": 300,
+   "profit": {
+    "fail_pct": 100.0,
+    "mean_gap_pct": 11.86,
+    "max_gap_pct": 19.77
+   },
+   "weight": {
+    "fail_pct": 96.3,
+    "mean_gap_pct": 2.32,
+    "max_gap_pct": 4.69
+   },
+   "density": {
+    "fail_pct": 96.3,
+    "mean_gap_pct": 2.32,
+    "max_gap_pct": 4.69
+   }
+  }
+ ],
+ "dp_vs_bruteforce_checks": 180,
+ "mismatches": 0
+}

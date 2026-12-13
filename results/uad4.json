@@ -1,0 +1,247 @@
+{
+ "mst": {
+  "kruskal": 68,
+  "prim": 68,
+  "bruteforce": 68,
+  "tree_edges": [
+   [
+    "D",
+    "E",
+    53,
+    5
+   ],
+   [
+    "A",
+    "B",
+    56,
+    6
+   ],
+   [
+    "F",
+    "D",
+    69,
+    7
+   ],
+   [
+    "C",
+    "E",
+    89,
+    9
+   ],
+   [
+    "A",
+    "E",
+    132,
+    13
+   ],
+   [
+    "G",
+    "H",
+    128,
+    13
+   ],
+   [
+    "G",
+    "E",
+    152,
+    15
+   ]
+  ],
+  "total_length_m": 679,
+  "all_edges_cost": 199
+ },
+ "capacity": 82,
+ "knapsack": {
+  "bruteforce": {
+   "benefit": 58,
+   "cost": 79,
+   "gap_pct": 0.0,
+   "items": [
+    "Switch-Agregasi-10G",
+    "Switch-PoE-24",
+    "AP-Indoor-x5",
+    "AP-Indoor-x10",
+    "AP-Outdoor-x3",
+    "SFP-PatchCord",
+    "CCTV-IP-x4-NVR",
+    "UPS-Rack-1kVA",
+    "Rak-PatchPanel-UTP",
+    "Server-Monitoring"
+   ]
+  },
+  "dp": {
+   "benefit": 58,
+   "cost": 79,
+   "gap_pct": 0.0,
+   "items": [
+    "Switch-Agregasi-10G",
+    "Switch-PoE-24",
+    "AP-Indoor-x5",
+    "AP-Indoor-x10",
+    "AP-Outdoor-x3",
+    "SFP-PatchCord",
+    "CCTV-IP-x4-NVR",
+    "UPS-Rack-1kVA",
+    "Rak-PatchPanel-UTP",
+    "Server-Monitoring"
+   ]
+  },
+  "greedy-profit": {
+   "benefit": 58,
+   "cost": 79,
+   "gap_pct": 0.0,
+   "items": [
+    "Switch-Agregasi-10G",
+    "SFP-PatchCord",
+    "Switch-PoE-24",
+    "AP-Indoor-x10",
+    "UPS-Rack-1kVA",
+    "AP-Indoor-x5",
+    "Rak-PatchPanel-UTP",
+    "AP-Outdoor-x3",
+    "CCTV-IP-x4-NVR",
+    "Server-Monitoring"
+   ]
+  },
+  "greedy-weight": {
+   "benefit": 55,
+   "cost": 64,
+   "gap_pct": 5.2,
+   "items": [
+    "CCTV-IP-x4-NVR",
+    "SFP-PatchCord",
+    "Rak-PatchPanel-UTP",
+    "AP-Outdoor-x3",
+    "Server-Monitoring",
+    "NAS-2Bay",
+    "Switch-Agregasi-10G",
+    "Switch-PoE-24",
+    "UPS-Rack-1kVA",
+    "AP-Indoor-x5"
+   ]
+  },
+  "greedy-density": {
+   "benefit": 55,
+   "cost": 64,
+   "gap_pct": 5.2,
+   "items": [
+    "SFP-PatchCord",
+    "CCTV-IP-x4-NVR",
+    "Switch-Agregasi-10G",
+    "Rak-PatchPanel-UTP",
+    "Switch-PoE-24",
+    "UPS-Rack-1kVA",
+    "AP-Outdoor-x3",
+    "Server-Monitoring",
+    "NAS-2Bay",
+    "AP-Indoor-x5"
+   ]
+  }
+ },
+ "sensitivity": [
+  {
+   "budget": 120,
+   "capacity": 52,
+   "optimal": 48,
+   "profit": 40,
+   "weight": 44,
+   "density": 47
+  },
+  {
+   "budget": 125,
+   "capacity": 57,
+   "optimal": 50,
+   "profit": 45,
+   "weight": 50,
+   "density": 50
+  },
+  {
+   "budget": 130,
+   "capacity": 62,
+   "optimal": 52,
+   "profit": 45,
+   "weight": 50,
+   "density": 50
+  },
+  {
+   "budget": 135,
+   "capacity": 67,
+   "optimal": 55,
+   "profit": 50,
+   "weight": 55,
+   "density": 55
+  },
+  {
+   "budget": 140,
+   "capacity": 72,
+   "optimal": 55,
+   "profit": 50,
+   "weight": 55,
+   "density": 55
+  },
+  {
+   "budget": 145,
+   "capacity": 77,
+   "optimal": 56,
+   "profit": 54,
+   "weight": 55,
+   "density": 55
+  },
+  {
+   "budget": 150,
+   "capacity": 82,
+   "optimal": 58,
+   "profit": 58,
+   "weight": 55,
+   "density": 55
+  },
+  {
+   "budget": 155,
+   "capacity": 87,
+   "optimal": 61,
+   "profit": 17,
+   "weight": 61,
+   "density": 61
+  },
+  {
+   "budget": 160,
+   "capacity": 92,
+   "optimal": 61,
+   "profit": 25,
+   "weight": 61,
+   "density": 61
+  },
+  {
+   "budget": 165,
+   "capacity": 97,
+   "optimal": 61,
+   "profit": 30,
+   "weight": 61,
+   "density": 61
+  },
+  {
+   "budget": 170,
+   "capacity": 102,
+   "optimal": 61,
+   "profit": 36,
+   "weight": 61,
+   "density": 61
+  },
+  {
+   "budget": 175,
+   "capacity": 107,
+   "optimal": 61,
+   "profit": 38,
+   "weight": 61,
+   "density": 61
+  },
+  {
+   "budget": 180,
+   "capacity": 112,
+   "optimal": 61,
+   "profit": 43,
+   "weight": 61,
+   "density": 61
+  }
+ ]
+}

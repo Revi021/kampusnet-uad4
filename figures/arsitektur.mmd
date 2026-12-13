@@ -1,0 +1,22 @@
+flowchart TB
+  D1["<b>data_uad4.py</b><br/>gedung, jalur, perangkat"]
+  G["<b>graph.py</b><br/>Edge, Graph, DSU"]
+  M["<b>mst.py</b><br/>Kruskal, Prim, brute force"]
+  K["<b>knapsack.py</b><br/>brute force, greedy x3, DP"]
+  P["<b>planner.py</b><br/>plan(): MST, kapasitas, knapsack"]
+  C["<b>__main__.py</b><br/>CLI"]
+  T["<b>tests/</b><br/>14 uji pytest"]
+  E["<b>experiments.py</b><br/>benchmark, Monte Carlo"]
+  D1 --> G
+  G --> M
+  M --> P
+  K --> P
+  P --> C
+  P --> T
+  P --> E
+  classDef data fill:#ffffff,stroke:#666666,color:#191919;
+  classDef core fill:#e7f1fb,stroke:#257de0,color:#191919,stroke-width:2px;
+  classDef tool fill:#f9f9f9,stroke:#c2c2c2,color:#191919;
+  class D1 data;
+  class G,M,K,P core;
+  class C,T,E tool;
